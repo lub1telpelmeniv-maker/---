@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Астрей vs Ніксар — Cyber Arena</title>
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="logo">⚡ ASTREUS // NYXAR</div>
+    <div class="score-box">
+      <span class="blue-score">🛡️ 0</span> : <span class="red-score">⚔️ 0</span>
+    </div>
+  </header>
+
+  <main id="screen-arena" class="screen active">
+    <div class="fighters-hud">
+      <div class="fighter-card astreus">
+        <h3>🛡️ АСТРЕЙ</h3>
+        <p id="astreus-status">Захист активний</p>
+      </div>
+      <div class="fighter-card nyxar">
+        <h3>⚔️ НІКСАР</h3>
+        <p id="nyxar-status">Сканування...</p>
+      </div>
+    </div>
+    <div id="battle-log" class="terminal-box"></div>
+        <div class="controls">
+      <button id="btn-defend" class="btn-blue">🛡️ Хід Астрея</button>
+      <button id="btn-attack" class="btn-red">⚔️ Хід Ніксара</button>
+    </div>
+  </main>
+
+  <main id="screen-site" class="screen">
+    <h2>🌐 Віртуальний Сайт-Мішень</h2>
+    <div id="site-feed" class="feed-box"></div>
+    <div class="site-inputs">
+      <input type="text" id="site-text" placeholder="Написати пост на сайт...">
+      <input type="file" id="site-media" accept="image/*,video/*,.txt,.js,.json">
+      <button id="btn-post" class="btn-neon">📤 Опублікувати</button>
+    </div>
+  </main>
+
+  <main id="screen-mentor" class="screen">
+    <h2>🧠 Режим Наставника та Пам'ять</h2>
+    <div id="mentor-box" class="terminal-box"></div>
+    <button id="btn-clear-mem" class="btn-outline">🧹 Очистити пам'ять AI</button>
+  </main>
+
+  <nav class="bottom-nav">
+    <button data-target="screen-arena" class="nav-btn active">⚔️ Арена</button>
+    <button data-target="screen-site" class="nav-btn">🌐 Сайт</button>
+    <button data-target="screen-mentor" class="nav-btn">🧠 Наставник</button>
+  </nav>
+
+  <script src="sandbox.js?v=1"></script>
+  <script src="ai-duel.js?v=1"></script>
+</body>
+</html>
